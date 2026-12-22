@@ -1,0 +1,63 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 3847,
+    "publicBaseUrl": "https://your-node.your-tailnet.ts.net"
+  },
+  "auth": {
+    "accessTokenTtlSeconds": 3600,
+    "refreshTokenTtlSeconds": 2592000,
+    "allowedRedirectUriPrefixes": [
+      "https://vertexaisearch.cloud.google.com/",
+      "https://gemini.google.com/",
+      "http://localhost:",
+      "http://127.0.0.1:"
+    ],
+    "allowedRedirectDomains": [
+      ".google.com",
+      ".googleusercontent.com"
+    ],
+    "staticClients": []
+  },
+  "security": {
+    "profile": "full-access",
+    "allowedRoots": [
+      "*"
+    ],
+    "enforceSensitivePathDenylist": true,
+    "deniedPaths": [],
+    "blockDangerousCommands": true,
+    "extraBlockedCommandPatterns": []
+  },
+  "tools": {
+    "enabledGroups": [
+      "fs",
+      "shell",
+      "git",
+      "net"
+    ],
+    "disabledTools": [],
+    "maxOutputBytes": 49152
+  },
+  "shell": {
+    "defaultShell": "git-bash",
+    "gitBashPath": "",
+    "defaultTimeoutMs": 30000,
+    "maxTimeoutMs": 300000,
+    "maxBackgroundProcesses": 10,
+    "maxProcessLogBytes": 524288
+  },
+  "watcher": {
+    "processName": "Gemini.exe",
+    "pollIntervalMs": 3000,
+    "stopGraceMs": 15000,
+    "tunnelProvider": "cloudflared-quick",
+    "enableFunnel": true,
+    "funnelPort": 443,
+    "cloudflaredPath": "",
+    "cloudflaredProtocol": "http2",
+    "cloudflaredTunnelToken": "",
+    "ngrokPath": "",
+    "ngrokDomain": ""
+  }
+}

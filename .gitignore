@@ -1,0 +1,8 @@
+node_modules/
+dist/
+dist-test/
+data/
+logs/
+config.json
+.env
+*.log
